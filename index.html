@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Discover — Pastel Ocean Link-in-Bio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --soft-ocean: #A7D8F3;
+      --pastel-ice: #DFF4FF;
+      --cloud-white: #F7FAFC;
+      --calm-slate: #7BB6D4;
+      --deep-coastal: #386A85;
+      --text: #14384A;
+      --muted: rgba(20,56,74,0.6);
+      --radius-pill: 999px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%;}
+    body{
+      margin:0; padding:32px; background: linear-gradient(180deg, var(--pastel-ice) 0%, var(--cloud-white) 100%);
+      font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex; align-items:center; justify-content:center;
+    }
+
+    .card{
+      width:100%; max-width:420px; background:linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.95));
+      border-radius:20px; padding:28px; box-shadow:0 6px 30px rgba(18,52,70,0.08); border:1px solid rgba(119,167,191,0.12);
+      backdrop-filter: blur(6px);
+    }
+
+    .handle{
+      display:flex; gap:12px; align-items:center;
+    }
+
+    .avatar{
+      width:64px; height:64px; border-radius:18px; background:linear-gradient(135deg,var(--soft-ocean),var(--calm-slate));
+      display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-family:'Quicksand', 'Poppins'; font-size:20px;
+      box-shadow:0 6px 18px rgba(103,157,182,0.12);
+    }
+
+    .title{
+      margin-top:18px; font-family:'Quicksand', 'Poppins'; font-weight:600; font-size:20px; letter-spacing:0.2px;
+      color:var(--deep-coastal);
+    }
+
+    .subtitle{ margin-top:6px; color:var(--muted); font-size:13px; }
+
+    .buttons{ margin-top:18px; display:flex; flex-direction:column; gap:12px; }
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px; text-decoration:none; padding:12px 18px;
+      border-radius:var(--radius-pill); font-weight:600; font-family:'Quicksand', 'Poppins';
+      box-shadow:0 6px 18px rgba(103,157,182,0.06); border:1px solid transparent;
+      transition: transform .12s ease, box-shadow .12s ease;
+      color:var(--deep-coastal);
+      background:var(--pastel-ice);
+    }
+
+    .btn:hover{ transform:translateY(-4px); box-shadow:0 12px 30px rgba(103,157,182,0.12); }
+
+    .btn.secondary{ background:transparent; border:1px solid rgba(56,106,133,0.08); }
+    .btn.ghost{ background:transparent; color:var(--muted); font-weight:600; border:0; }
+
+    .small{ font-size:13px; opacity:0.95; }
+
+    .footer{ margin-top:18px; text-align:center; font-size:13px; color:var(--muted); }
+
+    .icon{ width:18px; height:18px; display:inline-block; }
+
+    /* Responsive tweaks */
+    @media (max-width:420px){ body{padding:18px} .card{padding:20px} .title{font-size:18px} }
+
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <header class="handle">
+      <div class="avatar">CR</div>
+      <div>
+        <div class="title">✨ everything you need, neatly gathered</div>
+        <div class="subtitle">crafted in calm pastel ocean energy ♡</div>
+      </div>
+    </header>
+
+    <nav class="buttons" aria-label="Link collection">
+      <a class="btn" href="Winter_page.html" id="btn-winter" title="Winter outfit inspo">
+        <span class="icon">❄️</span>
+        <span class="small">winter outfit inspo</span>
+      </a>
+
+      <a class="btn" href="https://in.pinterest.com/ddsacools/" id="btn-pinterest" title="Pinterest board">
+        <span class="icon">↗️</span>
+        <span class="small">pinterest board</span>
+      </a>
+
+      <a class="btn" href="#" id="btn-dm" title="DM for collabs">
+        <span class="icon">💌</span>
+        <span class="small">dm for collabs-not available rn</span>
+      </a>
+
+    </nav>
+
+    <p class="footer">— crafted with pastel ocean love for my chaotic girlies ♡</p>
+  </main>
+
+  <script>
+    // Quick usage helper: replace '#' in each button with real links when you paste this file.
+    // Small enhancement: show a tiny toast when user clicks a placeholder link.
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        if (btn.getAttribute('href') === '#'){
+          e.preventDefault();
+          const old = btn.innerHTML;
+          btn.innerHTML = 'opening...';
+          setTimeout(()=> btn.innerHTML = old, 700);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

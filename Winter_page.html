@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Winter Outfit Inspo ❄️</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg1:#DFF4FF;
+      --bg2:#F7FAFC;
+      --border:#A7D8F3;
+      --text:#14384A;
+      --muted:rgba(20,56,74,0.6);
+      --card-white:rgba(255,255,255,0.9);
+      --radius:20px;
+      --pill:999px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0; padding:28px; background:linear-gradient(180deg,var(--bg1),var(--bg2));
+      font-family:'Poppins','Quicksand',sans-serif; color:var(--text);
+    }
+
+    .container{
+      max-width:900px; margin:0 auto;
+    }
+
+    h1{
+      font-family:'Quicksand'; font-size:28px; font-weight:700;
+      letter-spacing:.5px; margin-bottom:6px; color:var(--text);
+    }
+
+    .sub{margin-bottom:26px; color:var(--muted); font-size:14px;}
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(240px,1fr));
+      gap:18px;
+    }
+
+    .card{
+      background:var(--card-white);
+      padding:14px;
+      border-radius:var(--radius);
+      border:1px solid rgba(56,106,133,0.1);
+      box-shadow:0 6px 20px rgba(103,157,182,0.08);
+      backdrop-filter:blur(6px);
+    }
+
+    .card img{
+      width:100%; border-radius:16px;
+      height:310px; object-fit:cover;
+      box-shadow:0 4px 16px rgba(103,157,182,0.12);
+    }
+
+    .caption{
+      margin-top:10px;
+      font-size:13px;
+      color:var(--muted);
+      text-align:left;
+    }
+
+    a.back{
+      display:inline-block;
+      margin-top:30px;
+      text-decoration:none;
+      background:var(--bg1);
+      color:var(--text);
+      padding:10px 18px;
+      border-radius:var(--pill);
+      font-family:'Quicksand';
+      border:1px solid rgba(56,106,133,0.1);
+      box-shadow:0 4px 12px rgba(103,157,182,0.1);
+      transition:0.15s ease;
+    }
+
+    a.back:hover{
+      transform:translateY(-3px);
+      box-shadow:0 8px 18px rgba(103,157,182,0.2);
+    }
+
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <h1>❄️ Winter Outfit Inspiration</h1>
+  <p class="sub">soft, cozy & aesthetic winter fits curated for you</p>
+
+  <div class="grid ">
+    <div class="card">
+      <img src="o1.jpg" alt="winter outfit inspo 1">
+      <p class="caption">links:<br><a href="https://www2.hm.com/en_in/productpage.1011828056.html">Pullover</a><br>
+      <a href="https://www.meesho.com/wide-lag-jeans-for-women/p/6zwubq">Jeans option1</a><br>
+      <a href="https://www.ajio.com/only-women-lightly-washed-straight-jeans/p/442390046_blue">Jeans option2</a></p>
+    </div>
+
+  <a href="index.html" class="back">← back to main links</a>
+
+</div>
+</body>
+</html>
